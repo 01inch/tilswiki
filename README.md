@@ -1,4 +1,4 @@
-# NordVPN WireGuard Configuration Generator
+# secretary
 
 This (macOS) tool automates the generation of WireGuard configuration files for NordVPN servers. It allows users to generate configurations for specific countries or all available countries, leveraging NordVPN's recommended servers.
 
@@ -9,7 +9,7 @@ This tool automates extracting of the NordVPN WireGuard privatekey from keychain
 ### Installation
 
 ```
-npx generate-nordvpn-wgconf
+npx secretary
 ```
 
 ### Usage
