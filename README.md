@@ -1,4 +1,4 @@
-# secretary
+# tilswiki
 
 This (macOS) tool automates the generation of WireGuard configuration files for NordVPN servers. It allows users to generate configurations for specific countries or all available countries, leveraging NordVPN's recommended servers.
 
